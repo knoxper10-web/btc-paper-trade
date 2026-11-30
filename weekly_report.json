@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-23T02:01:16.186626",
+  "generated_at": "2026-11-30T02:59:29.743297",
   "trades": {
     "trade_summary": {
       "monthly_buy": 8
@@ -13,16 +13,16 @@
   },
   "performance": {
     "current": {
-      "days_running": 209,
+      "days_running": 216,
       "btc_holdings": 0.054746063532028905,
       "cash_balance": 6000.0,
-      "total_value": 9333.709530022545,
+      "total_value": 9279.289753029167,
       "total_invested": 4000.0,
-      "total_pnl": -666.2904699774554,
-      "roi_percent": -16.657261749436383,
-      "btc_price": 60894.05,
+      "total_pnl": -720.7102469708334,
+      "roi_percent": -18.017756174270836,
+      "btc_price": 59900.01,
       "avg_cost": 73064.61400023437,
-      "price_diff_percent": -16.65726174943637
+      "price_diff_percent": -18.017756174270826
     },
     "risk": {
       "max_value": 10681.760463932838,
@@ -30,25 +30,25 @@
       "max_drawdown_percent": -13.65696614526987
     },
     "comparison": {
-      "strategy_roi": -16.657261749436383,
-      "buy_hold_roi": -21.59781750257054,
-      "alpha": 4.940555753134156
+      "strategy_roi": -18.017756174270836,
+      "buy_hold_roi": -22.8776618468003,
+      "alpha": 4.8599056725294645
     },
     "weekly": {
-      "value_start": 9542.864128443485,
-      "value_end": 9333.709530022545,
-      "change": -209.1545984209406,
-      "change_percent": -2.191738199410531,
-      "btc_price_start": 64714.5,
-      "btc_price_end": 60894.05,
-      "btc_change_percent": -5.903545573248648
+      "value_start": 9310.890275821124,
+      "value_end": 9279.289753029167,
+      "change": -31.6005227919577,
+      "change_percent": -0.33939313917187297,
+      "btc_price_start": 60477.23,
+      "btc_price_end": 59900.01,
+      "btc_change_percent": -0.954441861837918
     }
   },
   "evaluation": {
     "comments": [
       "🟢 Buy&Holdを4.9%上回り戦略が有効",
       "✅ 最大DD -13.7% は健全",
-      "🟡 運用209日でROI -16.66% (まだ短期)"
+      "🟡 運用216日でROI -18.02% (まだ短期)"
     ],
     "warnings": [],
     "recommendations": [
