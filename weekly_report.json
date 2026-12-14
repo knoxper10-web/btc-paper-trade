@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T02:55:11.503195",
+  "generated_at": "2026-12-14T09:42:58.344816",
   "trades": {
     "trade_summary": {
       "monthly_buy": 9
@@ -13,16 +13,16 @@
   },
   "performance": {
     "current": {
-      "days_running": 223,
+      "days_running": 230,
       "btc_holdings": 0.06291848042247582,
       "cash_balance": 5500.0,
-      "total_value": 8447.068276194143,
+      "total_value": 8456.224173465222,
       "total_invested": 4500.0,
-      "total_pnl": -1552.9317238058575,
-      "roi_percent": -34.50959386235239,
-      "btc_price": 46839.47,
+      "total_pnl": -1543.7758265347784,
+      "roi_percent": -34.30612947855063,
+      "btc_price": 46984.99,
       "avg_cost": 71521.11700384461,
-      "price_diff_percent": -34.50959386235236
+      "price_diff_percent": -34.306129478550616
     },
     "risk": {
       "max_value": 10681.760463932838,
@@ -30,25 +30,25 @@
       "max_drawdown_percent": -22.8237709303255
     },
     "comparison": {
-      "strategy_roi": -34.50959386235239,
-      "buy_hold_roi": -39.693341549414555,
-      "alpha": 5.183747687062166
+      "strategy_roi": -34.30612947855063,
+      "buy_hold_roi": -39.505981937153166,
+      "alpha": 5.199852458602535
     },
     "weekly": {
-      "value_start": 9279.289753029167,
-      "value_end": 8447.068276194143,
-      "change": -832.2214768350241,
-      "change_percent": -8.968590258358411,
-      "btc_price_start": 59900.01,
-      "btc_price_end": 46839.47,
-      "btc_change_percent": -21.80390287080086
+      "value_start": 8492.986183206467,
+      "value_end": 8456.224173465222,
+      "change": -36.76200974124549,
+      "change_percent": -0.43285140171235303,
+      "btc_price_start": 47569.27,
+      "btc_price_end": 46984.99,
+      "btc_change_percent": -1.2282719495169903
     }
   },
   "evaluation": {
     "comments": [
       "✅ Buy&Holdを5.2%上回る優秀な結果",
       "🟡 最大DD -22.8% は注意レベル",
-      "🟡 運用223日でROI -34.51% (まだ短期)"
+      "🟡 運用230日でROI -34.31% (まだ短期)"
     ],
     "warnings": [],
     "recommendations": [
