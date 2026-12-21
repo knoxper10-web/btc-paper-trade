@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T09:42:58.344816",
+  "generated_at": "2026-12-21T00:46:55.921227",
   "trades": {
     "trade_summary": {
       "monthly_buy": 9
@@ -13,16 +13,16 @@
   },
   "performance": {
     "current": {
-      "days_running": 230,
+      "days_running": 237,
       "btc_holdings": 0.06291848042247582,
       "cash_balance": 5500.0,
-      "total_value": 8456.224173465222,
+      "total_value": 8409.966506658619,
       "total_invested": 4500.0,
-      "total_pnl": -1543.7758265347784,
-      "roi_percent": -34.30612947855063,
-      "btc_price": 46984.99,
+      "total_pnl": -1590.0334933413815,
+      "roi_percent": -35.334077629808476,
+      "btc_price": 46249.79,
       "avg_cost": 71521.11700384461,
-      "price_diff_percent": -34.306129478550616
+      "price_diff_percent": -35.33407762980849
     },
     "risk": {
       "max_value": 10681.760463932838,
@@ -30,25 +30,25 @@
       "max_drawdown_percent": -22.8237709303255
     },
     "comparison": {
-      "strategy_roi": -34.30612947855063,
-      "buy_hold_roi": -39.505981937153166,
-      "alpha": 5.199852458602535
+      "strategy_roi": -35.334077629808476,
+      "buy_hold_roi": -40.4525651348894,
+      "alpha": 5.118487505080921
     },
     "weekly": {
-      "value_start": 8492.986183206467,
-      "value_end": 8456.224173465222,
-      "change": -36.76200974124549,
-      "change_percent": -0.43285140171235303,
-      "btc_price_start": 47569.27,
-      "btc_price_end": 46984.99,
-      "btc_change_percent": -1.2282719495169903
+      "value_start": 8456.224173465222,
+      "value_end": 8409.966506658619,
+      "change": -46.25766680660308,
+      "change_percent": -0.5470250771231311,
+      "btc_price_start": 46984.99,
+      "btc_price_end": 46249.79,
+      "btc_change_percent": -1.5647550419825462
     }
   },
   "evaluation": {
     "comments": [
-      "✅ Buy&Holdを5.2%上回る優秀な結果",
+      "✅ Buy&Holdを5.1%上回る優秀な結果",
       "🟡 最大DD -22.8% は注意レベル",
-      "🟡 運用230日でROI -34.31% (まだ短期)"
+      "🟡 運用237日でROI -35.33% (まだ短期)"
     ],
     "warnings": [],
     "recommendations": [
